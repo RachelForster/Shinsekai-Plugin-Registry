@@ -795,5 +795,45 @@
     "forks": 0,
     "forks_count": 0,
     "repo_updated_at": "2026-11-25T13:42:13Z"
+  },
+  "gpt_sovits_emotion_voice": {
+    "name": "gpt_sovits_emotion_voice",
+    "display_name": "GPT-sovits多参考语音插件",
+    "author": "yzyby",
+    "repo": "yzyby2/shinsekai-gpt-sovits-emotion-voice",
+    "description": "可以同时插入多条参考语音，让角色说话不死板，调节采样步数，可防电音",
+    "desc": "可以同时插入多条参考语音，让角色说话不死板，调节采样步数，可防电音",
+    "entry": "plugins.gpt_sovits_emotion_voice.plugin:GptSovitsEmotionVoicePlugin",
+    "trust_level": "community",
+    "verified": false,
+    "review": {
+      "status": "ci_passed"
+    },
+    "version": "0.6.1",
+    "commit_sha": "46b0d0e88290b4e0709abbd683984a7ecc3ca34e",
+    "updated_at": "2026-11-29T03:23:25Z",
+    "download_url": "https://r2.shinsekai.studio/plugins/yzyby2/gpt_sovits_emotion_voice/0.6.1/gpt_sovits_emotion_voice-0.6.1-46b0d0e88290.zip",
+    "sha256": "5041e12e0cad6dd4db877578e4eb01717e2c3683d687a9fb77df4acbc054b076",
+    "size": 23749,
+    "package": {
+      "source": "r2",
+      "url": "https://r2.shinsekai.studio/plugins/yzyby2/gpt_sovits_emotion_voice/0.6.1/gpt_sovits_emotion_voice-0.6.1-46b0d0e88290.zip",
+      "sha256": "5041e12e0cad6dd4db877578e4eb01717e2c3683d687a9fb77df4acbc054b076",
+      "size": 23749,
+      "r2_key": "plugins/yzyby2/gpt_sovits_emotion_voice/0.6.1/gpt_sovits_emotion_voice-0.6.1-46b0d0e88290.zip"
+    },
+    "sec_scan": {
+      "static": {
+        "pass": true,
+        "msg": "No blocked patterns found.",
+        "findings": []
+      }
+    },
+    "plugin_id": "com.local.gpt_sovits_emotion_voice",
+    "stars": 0,
+    "stargazers_count": 0,
+    "forks": 0,
+    "forks_count": 0,
+    "repo_updated_at": "2026-11-21T18:55:45Z"
   }
 }
