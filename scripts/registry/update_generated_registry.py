@@ -276,6 +276,34 @@ def git_show_json(ref: str, path: str) -> Any:
     return json.loads(completed.stdout)
 
 
+def git_show_valid_registry_json(ref: str, path: str, *, max_commits: int = 20) -> Any:
+    """Load registry JSON from ``ref``, falling back to earlier commits if ``ref`` is malformed."""
+    try:
+        payload = git_show_json(ref, path)
+        normalize_registry(payload)
+        return payload
+    except (json.JSONDecodeError, RegistryUpdateError) as first_exc:
+        completed = subprocess.run(
+            ["git", "rev-list", f"-n{max_commits}", ref, "--", path],
+            check=True,
+            stdout=subprocess.PIPE,
+            stderr=subprocess.PIPE,
+            text=True,
+            encoding="utf-8",
+        )
+        for commit in completed.stdout.splitlines():
+            commit = commit.strip()
+            if not commit:
+                continue
+            try:
+                payload = git_show_json(commit, path)
+                normalize_registry(payload)
+                return payload
+            except (subprocess.CalledProcessError, json.JSONDecodeError, RegistryUpdateError):
+                continue
+        raise first_exc
+
+
 def parse_plugin_names(value: str | None) -> list[str]:
     if not value:
         return []
@@ -302,7 +330,7 @@ def main(argv: list[str] | None = None) -> int:
     try:
         plugin_names = list(args.plugin_name) + parse_plugin_names(args.plugin_names)
         if args.detect_changed_from:
-            old_registry = git_show_json(args.detect_changed_from, str(args.plugins_json).replace("\\", "/"))
+            old_registry = git_show_valid_registry_json(args.detect_changed_from, str(args.plugins_json).replace("\\", "/"))
             new_registry = load_json(args.plugins_json)
             plugin_names = detect_changed_plugin_names(old_registry, new_registry)
             if args.selection_output:

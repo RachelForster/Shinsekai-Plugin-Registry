@@ -6,6 +6,7 @@ from pathlib import Path
 
 from scripts.registry.update_generated_registry import (
     detect_changed_plugin_names,
+    git_show_valid_registry_json,
     merge_package_results,
     merge_repo_metadata,
     update_generated_registry,
@@ -335,3 +336,29 @@ def test_update_generated_registry_dry_run_does_not_write(tmp_path: Path) -> Non
 
     assert not output.exists()
     assert not md5_output.exists()
+
+
+def test_git_show_valid_registry_json_falls_back_past_malformed_commit(monkeypatch) -> None:
+    calls: list[list[str]] = []
+
+    class Completed:
+        def __init__(self, stdout: str) -> None:
+            self.stdout = stdout
+
+    def fake_run(cmd: list[str], **_kwargs: object) -> Completed:
+        calls.append(cmd)
+        if cmd[:2] == ["git", "show"]:
+            target = cmd[2]
+            if target == "HEAD^:plugins.json" or target == "badcommit:plugins.json":
+                return Completed('[{"name": "broken",}]')
+            if target == "goodcommit:plugins.json":
+                return Completed(json.dumps([plugin("good_plugin")]))
+        if cmd[:2] == ["git", "rev-list"]:
+            return Completed("badcommit\ngoodcommit\n")
+        raise AssertionError(f"unexpected command: {cmd}")
+
+    monkeypatch.setattr("scripts.registry.update_generated_registry.subprocess.run", fake_run)
+
+    loaded = git_show_valid_registry_json("HEAD^", "plugins.json")
+    assert loaded == [plugin("good_plugin")]
+    assert any(cmd[:2] == ["git", "rev-list"] for cmd in calls)
