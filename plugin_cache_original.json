@@ -854,18 +854,18 @@
     ],
     "social_link": "https://space.bilibili.com/201130257",
     "lowest_shinsekai_version": "v2.6.0",
-    "version": "0.9.2",
-    "commit_sha": "fed488b2fe5d4924ca7da26ca7dbdc8b164bb2fc",
-    "updated_at": "2026-12-01T22:46:16Z",
-    "download_url": "https://r2.shinsekai.studio/plugins/Roche114514/nanami_cover/0.9.2/nanami_cover-0.9.2-fed488b2fe5d.zip",
-    "sha256": "c41d811bc5a8ecbfa0db3f2f6b4e103d10a48b308771db212dfbb4a564a4f01e",
-    "size": 1227467,
+    "version": "0.9.5",
+    "commit_sha": "85710dbd6b1236c852945cc3dea8cc7ddfce40ab",
+    "updated_at": "2026-12-02T21:41:12Z",
+    "download_url": "https://r2.shinsekai.studio/plugins/Roche114514/nanami_cover/0.9.5/nanami_cover-0.9.5-85710dbd6b12.zip",
+    "sha256": "7b8ab37356f9764d3a805e0f0080274a5c5717fba0525945730affe13865a91c",
+    "size": 1252663,
     "package": {
       "source": "r2",
-      "url": "https://r2.shinsekai.studio/plugins/Roche114514/nanami_cover/0.9.2/nanami_cover-0.9.2-fed488b2fe5d.zip",
-      "sha256": "c41d811bc5a8ecbfa0db3f2f6b4e103d10a48b308771db212dfbb4a564a4f01e",
-      "size": 1227467,
-      "r2_key": "plugins/Roche114514/nanami_cover/0.9.2/nanami_cover-0.9.2-fed488b2fe5d.zip"
+      "url": "https://r2.shinsekai.studio/plugins/Roche114514/nanami_cover/0.9.5/nanami_cover-0.9.5-85710dbd6b12.zip",
+      "sha256": "7b8ab37356f9764d3a805e0f0080274a5c5717fba0525945730affe13865a91c",
+      "size": 1252663,
+      "r2_key": "plugins/Roche114514/nanami_cover/0.9.5/nanami_cover-0.9.5-85710dbd6b12.zip"
     },
     "sec_scan": {
       "static": {
@@ -874,7 +874,7 @@
         "findings": []
       }
     },
-    "logo": "https://r2.shinsekai.studio/assets/Roche114514/nanami_cover/0.9.2/logo-fed488b2fe5d.png",
+    "logo": "https://r2.shinsekai.studio/assets/Roche114514/nanami_cover/0.9.5/logo-85710dbd6b12.png",
     "plugin_id": "community.nanami.cover",
     "stars": 0,
     "stargazers_count": 0,
