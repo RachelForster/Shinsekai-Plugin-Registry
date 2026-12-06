@@ -631,18 +631,18 @@
     ],
     "social_link": "https://space.bilibili.com/201130257",
     "lowest_shinsekai_version": "2.6.0",
-    "version": "1.3.8",
-    "commit_sha": "b0522d72b952799d39cc0f0de7c25f509660bfd0",
-    "updated_at": "2026-12-01T22:46:18Z",
-    "download_url": "https://r2.shinsekai.studio/plugins/Roche114514/nanami_persona/1.3.8/nanami_persona-1.3.8-b0522d72b952.zip",
-    "sha256": "4a0736fef2fd1faf2fdddbfb9f66ca0ea88318af27b3abcf0be14b8c3a651017",
-    "size": 580255,
+    "version": "1.4.0",
+    "commit_sha": "ad2e9540308fbe43c44b6e544415faa794a236c7",
+    "updated_at": "2026-12-06T13:38:16Z",
+    "download_url": "https://r2.shinsekai.studio/plugins/Roche114514/nanami_persona/1.4.0/nanami_persona-1.4.0-ad2e9540308f.zip",
+    "sha256": "06525e1498bf7ecb05d43acff01c91360268337a217001131f72c8016dd0a2c8",
+    "size": 600257,
     "package": {
       "source": "r2",
-      "url": "https://r2.shinsekai.studio/plugins/Roche114514/nanami_persona/1.3.8/nanami_persona-1.3.8-b0522d72b952.zip",
-      "sha256": "4a0736fef2fd1faf2fdddbfb9f66ca0ea88318af27b3abcf0be14b8c3a651017",
-      "size": 580255,
-      "r2_key": "plugins/Roche114514/nanami_persona/1.3.8/nanami_persona-1.3.8-b0522d72b952.zip"
+      "url": "https://r2.shinsekai.studio/plugins/Roche114514/nanami_persona/1.4.0/nanami_persona-1.4.0-ad2e9540308f.zip",
+      "sha256": "06525e1498bf7ecb05d43acff01c91360268337a217001131f72c8016dd0a2c8",
+      "size": 600257,
+      "r2_key": "plugins/Roche114514/nanami_persona/1.4.0/nanami_persona-1.4.0-ad2e9540308f.zip"
     },
     "sec_scan": {
       "static": {
@@ -651,7 +651,7 @@
         "findings": []
       }
     },
-    "logo": "https://r2.shinsekai.studio/assets/Roche114514/nanami_persona/1.3.8/logo-b0522d72b952.png",
+    "logo": "https://r2.shinsekai.studio/assets/Roche114514/nanami_persona/1.4.0/logo-ad2e9540308f.png",
     "plugin_id": "community.nanami.persona",
     "stars": 2,
     "stargazers_count": 2,
