@@ -903,18 +903,18 @@
     ],
     "social_link": "https://github.com/RachelForster",
     "lowest_shinsekai_version": "v2.8.0",
-    "version": "0.1.0",
-    "commit_sha": "54b1c864fb3483ba4fa3239656e31c5d1cd50019",
-    "updated_at": "2026-12-06T13:28:05Z",
-    "download_url": "https://r2.shinsekai.studio/plugins/RachelForster/werewolf/0.1.0/werewolf-0.1.0-54b1c864fb34.zip",
-    "sha256": "ae0f70d273f5db1ad559b5421e33fb881a234b872b737ba4881a9ab2341084f1",
-    "size": 606342,
+    "version": "0.1.1",
+    "commit_sha": "2231eb7a74fa67ae16c59f11f91d05410de91ab9",
+    "updated_at": "2026-12-06T22:49:33Z",
+    "download_url": "https://r2.shinsekai.studio/plugins/RachelForster/werewolf/0.1.1/werewolf-0.1.1-2231eb7a74fa.zip",
+    "sha256": "fbc32aca7cf8d307b7bbf9d0e973590c5701879bc4b5781427e67d2300c1fb7c",
+    "size": 610549,
     "package": {
       "source": "r2",
-      "url": "https://r2.shinsekai.studio/plugins/RachelForster/werewolf/0.1.0/werewolf-0.1.0-54b1c864fb34.zip",
-      "sha256": "ae0f70d273f5db1ad559b5421e33fb881a234b872b737ba4881a9ab2341084f1",
-      "size": 606342,
-      "r2_key": "plugins/RachelForster/werewolf/0.1.0/werewolf-0.1.0-54b1c864fb34.zip"
+      "url": "https://r2.shinsekai.studio/plugins/RachelForster/werewolf/0.1.1/werewolf-0.1.1-2231eb7a74fa.zip",
+      "sha256": "fbc32aca7cf8d307b7bbf9d0e973590c5701879bc4b5781427e67d2300c1fb7c",
+      "size": 610549,
+      "r2_key": "plugins/RachelForster/werewolf/0.1.1/werewolf-0.1.1-2231eb7a74fa.zip"
     },
     "sec_scan": {
       "static": {
@@ -923,7 +923,7 @@
         "findings": []
       }
     },
-    "logo": "https://r2.shinsekai.studio/assets/RachelForster/werewolf/0.1.0/logo-54b1c864fb34.png",
+    "logo": "https://r2.shinsekai.studio/assets/RachelForster/werewolf/0.1.1/logo-2231eb7a74fa.png",
     "stars": 0,
     "stargazers_count": 0,
     "forks": 0,
