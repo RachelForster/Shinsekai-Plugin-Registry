@@ -308,5 +308,27 @@
     ],
     "social_link": "https://space.bilibili.com/201130257",
     "lowest_shinsekai_version": "v2.6.0"
+  },
+  {
+    "name": "werewolf",
+    "display_name": "狼人杀 · 学级裁判",
+    "author": "RachelForster",
+    "repo": "RachelForster/Shinsekai-Werewolf",
+    "description": "弹丸论破风格圆桌学级裁判狼人杀舞台插件，支持多角色隔离推理、暗夜行动、证词弹丸、语音演绎与防剧透复盘。",
+    "desc": "弹丸论破风格圆桌学级裁判狼人杀舞台插件，支持多角色隔离推理、暗夜行动、证词弹丸、语音演绎与防剧透复盘。",
+    "entry": "plugins.werewolf.plugin:WerewolfPlugin",
+    "trust_level": "community",
+    "verified": false,
+    "review": {
+      "status": "ci_passed"
+    },
+    "tags": [
+      "狼人杀",
+      "桌面游戏",
+      "多角色",
+      "学级裁判"
+    ],
+    "social_link": "https://github.com/RachelForster",
+    "lowest_shinsekai_version": "v2.8.0"
   }
 ]
