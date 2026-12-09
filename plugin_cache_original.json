@@ -724,18 +724,18 @@
     ],
     "social_link": "https://space.bilibili.com/201130257",
     "lowest_shinsekai_version": "v2.6.0",
-    "version": "v0.7.2",
-    "commit_sha": "655c49e72b3673be90fceb7dae50b7823404c31d",
-    "updated_at": "2026-12-08T15:37:39Z",
-    "download_url": "https://r2.shinsekai.studio/plugins/Roche114514/nanami_world/0.7.2/nanami_world-0.7.2-655c49e72b36.zip",
-    "sha256": "210a9f7745e8a13f26457540144deb41eccd15a806deea8939cb8ab548d532fb",
-    "size": 7729771,
+    "version": "v0.7.5",
+    "commit_sha": "43f22778368d314703f8dd7574aff545239c2b28",
+    "updated_at": "2026-12-09T17:59:28Z",
+    "download_url": "https://r2.shinsekai.studio/plugins/Roche114514/nanami_world/0.7.5/nanami_world-0.7.5-43f22778368d.zip",
+    "sha256": "9df60ba2bc2748e650285ce42ab0a42404b1ddf1e2c895630f52740648df6280",
+    "size": 7850315,
     "package": {
       "source": "r2",
-      "url": "https://r2.shinsekai.studio/plugins/Roche114514/nanami_world/0.7.2/nanami_world-0.7.2-655c49e72b36.zip",
-      "sha256": "210a9f7745e8a13f26457540144deb41eccd15a806deea8939cb8ab548d532fb",
-      "size": 7729771,
-      "r2_key": "plugins/Roche114514/nanami_world/0.7.2/nanami_world-0.7.2-655c49e72b36.zip"
+      "url": "https://r2.shinsekai.studio/plugins/Roche114514/nanami_world/0.7.5/nanami_world-0.7.5-43f22778368d.zip",
+      "sha256": "9df60ba2bc2748e650285ce42ab0a42404b1ddf1e2c895630f52740648df6280",
+      "size": 7850315,
+      "r2_key": "plugins/Roche114514/nanami_world/0.7.5/nanami_world-0.7.5-43f22778368d.zip"
     },
     "sec_scan": {
       "static": {
@@ -744,7 +744,7 @@
         "findings": []
       }
     },
-    "logo": "https://r2.shinsekai.studio/assets/Roche114514/nanami_world/0.7.2/logo-655c49e72b36.png",
+    "logo": "https://r2.shinsekai.studio/assets/Roche114514/nanami_world/0.7.5/logo-43f22778368d.png",
     "stars": 2,
     "stargazers_count": 2,
     "forks": 0,
