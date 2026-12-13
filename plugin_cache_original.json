@@ -653,11 +653,11 @@
     },
     "logo": "https://r2.shinsekai.studio/assets/Roche114514/nanami_persona/1.4.0/logo-ad2e9540308f.png",
     "plugin_id": "community.nanami.persona",
-    "stars": 2,
-    "stargazers_count": 2,
+    "stars": 3,
+    "stargazers_count": 3,
     "forks": 0,
     "forks_count": 0,
-    "repo_updated_at": "2026-11-18T06:21:42Z"
+    "repo_updated_at": "2026-12-13T06:48:34Z"
   },
   "snk_deepspace": {
     "name": "snk_deepspace",
@@ -746,11 +746,11 @@
     },
     "logo": "https://r2.shinsekai.studio/assets/Roche114514/nanami_world/0.8.1/logo-681a4631c745.png",
     "plugin_id": "community.nanami.world",
-    "stars": 2,
-    "stargazers_count": 2,
+    "stars": 3,
+    "stargazers_count": 3,
     "forks": 0,
     "forks_count": 0,
-    "repo_updated_at": "2026-12-06T09:42:07Z"
+    "repo_updated_at": "2026-12-13T06:48:33Z"
   },
   "nanami_story": {
     "name": "nanami_story",
@@ -791,11 +791,11 @@
       }
     },
     "logo": "https://r2.shinsekai.studio/assets/Roche114514/nanami_story/0.0.0/logo-dfddbef3a3af.png",
-    "stars": 0,
-    "stargazers_count": 0,
+    "stars": 1,
+    "stargazers_count": 1,
     "forks": 0,
     "forks_count": 0,
-    "repo_updated_at": "2026-11-25T13:42:13Z"
+    "repo_updated_at": "2026-12-13T06:48:36Z"
   },
   "gpt_sovits_emotion_voice": {
     "name": "gpt_sovits_emotion_voice",
@@ -877,11 +877,11 @@
     },
     "logo": "https://r2.shinsekai.studio/assets/Roche114514/nanami_cover/0.9.7/logo-b52c421fa81e.png",
     "plugin_id": "community.nanami.cover",
-    "stars": 0,
-    "stargazers_count": 0,
+    "stars": 1,
+    "stargazers_count": 1,
     "forks": 0,
     "forks_count": 0,
-    "repo_updated_at": "2026-11-30T14:09:29Z"
+    "repo_updated_at": "2026-12-13T06:48:34Z"
   },
   "werewolf": {
     "name": "werewolf",
