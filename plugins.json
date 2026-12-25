@@ -330,5 +330,26 @@
     ],
     "social_link": "https://github.com/RachelForster",
     "lowest_shinsekai_version": "v2.8.0"
+  },
+  {
+    "name": "shinsekai_camera",
+    "display_name": "External Camera & Gimbal",
+    "author": "1457a",
+    "repo": "1457a/shinsekai-camera",
+    "description": "macOS 摄像头实时预览、4K 抓帧、本地 Vision OCR、软件视野变焦及可选 Osmo Pocket 4 云台控制。（Gemini 辅助生成，不保证稳定性）",
+    "desc": "macOS 摄像头实时预览、4K 抓帧、本地 Vision OCR、软件视野变焦及可选 Osmo Pocket 4 云台控制。（Gemini 辅助生成，不保证稳定性）",
+    "entry": "plugins.shinsekai_camera.plugin:CameraPlugin",
+    "trust_level": "community",
+    "verified": false,
+    "review": {
+      "status": "ci_passed"
+    },
+    "tags": [
+      "camera",
+      "vision",
+      "ocr",
+      "macos",
+      "gimbal"
+    ]
   }
 ]
